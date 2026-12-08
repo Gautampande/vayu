@@ -33,9 +33,11 @@ Users select their data stack, provide the relevant failure context, and begin a
 
 ![VAYU investigation workspace](assets/debug-workspace.png)
 
-### Incident investigation
+### Incident review and safety boundaries
 
-VAYU records the failure signal, diagnosis, supporting evidence, and the eventual outcome for review.
+VAYU records incident signals, presents the available evidence, and makes uncertainty explicit. In this synthetic example, the system correctly marks the report as inconclusive because no real failure evidence exists.
+
+![VAYU incident safety workflow](assets/incident-safety-workflow.png)
 
 
 ## Engineering principles
