@@ -24,6 +24,19 @@ VAYU helps data engineers investigate failed pipelines with structured, reviewab
    - Evidence from the supplied logs and code
    - Assumptions and review boundaries
    - Suggested fix and prevention guidance
+  
+## Product preview
+
+### Investigation workspace
+
+Users select their data stack, provide the relevant failure context, and begin an investigation from one workspace.
+
+![VAYU investigation workspace](assets/debug-workspace.png)
+
+### Incident investigation
+
+VAYU records the failure signal, diagnosis, supporting evidence, and the eventual outcome for review.
+
 
 ## Engineering principles
 
