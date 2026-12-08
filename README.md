@@ -37,7 +37,7 @@ Users select their data stack, provide the relevant failure context, and begin a
 
 VAYU records incident signals, presents the available evidence, and makes uncertainty explicit. In this synthetic example, the system correctly marks the report as inconclusive because no real failure evidence exists.
 
-![VAYU incident safety workflow](assets/incident-safety-workflow-clean.png)
+![VAYU incident safety workflow](assets/incident-safety-workflow.png)
 
 ## Engineering principles
 
